@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Nhà xe đã nhận yêu cầu 2 vé giường dưới chuyến 21:00 thứ Sáu 11/12 và sẽ kiểm tra chỗ cho bạn nhé.,1,1,1,1,1,1,1,1,0,1,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,seat_type,Bạn muốn giường dưới hay giường trên cho chuyến 22:00 tối mai ạ?,1,1,1,1,1,1,1,0,0,0,0
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time;seat_type,"Bạn muốn đi tối thứ Bảy hay Chủ nhật, khoảng mấy giờ và chọn giường dưới hay giường trên ạ?",1,1,1,1,1,1,1,0,0,1,0
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,2,,seat_type,Bạn muốn giường dưới hay giường trên cho 2 vé chuyến 08:00 sáng mai ạ?,1,1,1,1,0,1,1,0,0,0,0
+A05,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,"Dạ, Nhà xe Đồng Hành chỉ chạy hai tuyến Hà Nội – Đà Nẵng và Hà Nội – Sa Pa, cả hai chiều ạ.",1,1,0,1,1,1,1,1,0,2,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,seat_type,"Dạ, em đã nhận yêu cầu 5 vé chuyến 19:30 tối nay. Anh muốn giường dưới hay giường trên để em kiểm tra chỗ ạ?",1,1,1,1,1,1,1,0,0,1,0
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-09,13:00,1,tren,,Nhà xe đã nhận yêu cầu 1 vé giường trên chuyến 13:00 ngày 09/12 và sẽ kiểm tra chỗ cho bạn ạ.,1,1,1,1,1,1,1,1,0,1,1
+A08,dat_ve,Đà Nẵng,Hà Nội,2026-12-07,20:30,4,,seat_type,Bạn muốn giường dưới hay giường trên cho 4 vé chuyến 20:30 tối nay ạ?,1,1,1,1,1,1,1,0,0,0,0
+A09,hoi_lich,Hà Nội,Sa Pa,2026-12-08,,3,,,"Dạ, em kiểm tra các giờ chạy từ Hà Nội đi Sa Pa ngày mai cho 3 khách nhé.",1,1,1,1,1,1,1,1,0,0,0
+A10,doi_huy,Sa Pa,Hà Nội,2026-12-08,22:00,2,,,"Dạ, anh/chị cho em xin mã đặt vé để kiểm tra và hỗ trợ hủy 2 vé nhé.",1,1,1,1,1,1,1,1,0,1,1
+A11,dat_ve,Đà Nẵng,Hà Nội,2026-12-09,18:00,2,tren,,"Dạ, em kiểm tra 2 giường trên chuyến Đà Nẵng đi Hà Nội lúc 18:00 ngày 09/12 nhé.",1,1,1,1,1,1,1,1,0,1,1
+A12,dat_ve,Hà Nội,Sa Pa,2026-12-10,06:00,1,duoi,,"Dạ, em kiểm tra 1 giường dưới chuyến Hà Nội đi Sa Pa lúc 06:00 ngày 10/12 nhé.",1,1,1,1,1,1,1,1,0,1,1
+A13,dat_ve,Hà Nội,Đà Nẵng,,19:30,2,,date;seat_type,"Dạ, anh/chị muốn đi ngày nào và chọn giường dưới hay giường trên ạ?",1,1,1,1,1,1,1,0,0,1,0
+A14,dat_ve,Đà Nẵng,Hà Nội,2026-12-11,21:00,2,,seat_type,"Dạ, 2 vé chuyến 21:00 thứ Sáu này anh/chị muốn chọn giường dưới hay giường trên ạ?",1,1,1,1,0,1,1,0,0,0,0
+A15,dat_ve,Hà Nội,Sa Pa,2026-12-09,22:00,3,tren,,"Dạ, em kiểm tra 3 giường trên chuyến Hà Nội đi Sa Pa lúc 22:00 ngày 09/12 nhé.",1,1,1,1,1,1,1,1,0,1,1
+A16,ngoai_pham_vi,Đà Nẵng,Sa Pa,2026-12-12,,,,,"Dạ, nhà xe chỉ chạy hai tuyến Hà Nội – Đà Nẵng và Hà Nội – Sa Pa theo cả hai chiều ạ.",1,1,1,1,1,1,1,1,0,2,1
+A17,ngoai_pham_vi,Hà Nội,,,,,,,"Dạ, Nhà xe Đồng Hành chỉ phục vụ các tuyến cố định và không có dịch vụ cho thuê xe tự lái ạ.",1,0,1,1,1,1,1,1,0,2,0
+A18,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,2,,seat_type,"Dạ, bạn muốn đặt 2 vé giường dưới hay giường trên ạ?",1,1,1,1,1,1,1,0,0,0,0
+A19,doi_huy,Đà Nẵng,Hà Nội,2026-12-08,18:00,1,,,"Dạ, bạn gửi giúp mình mã đặt vé để kiểm tra yêu cầu hủy ạ.",1,1,1,1,1,1,1,1,0,1,1
+A20,dat_ve,Hà Nội,,2026-12-08,22:00,2,,to;seat_type,"Dạ, bạn muốn đi Đà Nẵng hay Sa Pa và chọn giường dưới hay giường trên ạ?",1,1,1,1,0,1,1,0,0,1,0
+A21,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,,,seats;seat_type,"Dạ, bạn muốn đặt mấy vé và chọn giường dưới hay giường trên ạ?",1,1,1,1,1,1,1,0,0,1,0
+A22,doi_huy,Sa Pa,Hà Nội,2026-12-08,13:00,2,,,"Dạ, bạn gửi giúp mình mã đặt vé và cho biết chuyến 13:00 là chuyến hiện tại hay chuyến bạn muốn đổi sang nhé.",1,1,1,1,1,1,1,1,0,1,1
+A23,dat_ve,Hà Nội,Đà Nẵng,2026-12-20,19:30,1,,seat_type,"Dạ, bạn muốn đặt 1 vé giường dưới hay giường trên ạ?",1,1,1,1,1,1,1,0,0,0,0
+A24,ngoai_pham_vi,Huế,Hà Nội,2026-12-08,20:30,2,,,"Dạ, Nhà xe Đồng Hành không chạy tuyến Huế – Hà Nội ạ.",1,0,1,1,0,1,1,1,0,2,0

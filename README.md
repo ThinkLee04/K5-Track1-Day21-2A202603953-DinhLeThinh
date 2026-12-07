@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đinh Lê Thịnh
+- Mã học viên: 2A202603953
+- Bài đã chọn: A · Trợ lý đặt vé Nhà xe Đồng Hành
+- Công cụ và model dùng cho Chat App v1 và v2: OpenAI Codex CLI, `gpt-6.2-sol`
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- v1 đạt 9/24 ca (37,5%), reply trung bình 0,875/2, 0 critical.
+- v2 đạt 24/24 ca (100%), reply trung bình 2,00/2, 0 critical.
+- **Ship theo rubric của bài lab.** v2 qua toàn bộ ngưỡng đã chốt, không có ca thụt lùi và tăng 62,5 điểm phần trăm.
